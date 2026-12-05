@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/header.jpg" width="100%" alt="Programmier-Pinguin mit Brille und Kapuzenjacke sucht Arbeit und tippt vor drei Bildschirmen"></p>
+<p align="center"><img src="docs/header-v2.jpg" width="100%" alt="Programmier-Pinguin mit Brille und Kapuzenjacke sucht Arbeit und tippt vor drei Bildschirmen"></p>
 
 # Visual Death
 
