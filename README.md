@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/header.jpg" width="100%" alt="Ein Pinguin mit Brille und Kapuzenpulli bastelt in seiner Werkstatt an einem Rechner"></p>
+
 # Visual Death
 
 Visual Death ist meine Familie eigener Programme, vor allem für den Linux-Desktop, dazu Android und eine eigene Distribution.
