@@ -1,0 +1,47 @@
+# Visual Death
+
+Visual Death ist meine Familie eigener Programme, vor allem für den Linux-Desktop, dazu Android und eine eigene Distribution.
+Jedes Programm ist aus einem konkreten Bedarf entstanden: Datenbanken, Entwicklung, Mail, Belege, Routen, Updates.
+Diese Seite ist die Übersicht, der Code liegt in den verlinkten Repositories.
+Der Status steht ehrlich dabei: **fertig**, **Beta**, **Konzept** oder **eingestellt**.
+Verantwortlich: Peter Päffgen.
+
+*English:* Visual Death is a family of my own tools, mainly for the Linux desktop, plus Android and an Arch-based distribution.
+Each one started from a concrete need. This page is the index; the code lives in the linked repositories.
+Documentation is mostly in German, and the status column says honestly how far each project is.
+
+## Projekte
+
+| Name | Zweck | Status | Stack | Link | Screenshot |
+|---|---|---|---|---|---|
+| Datenbank-Studio mit KI-Assistenz (Visual Death DB Studio) | Datenbanken verwalten, am Desktop und im Web. | Beta | Python, PySide6, FastAPI | [pi-db-studio](https://github.com/peter1965p/pi-db-studio) | <img src="https://raw.githubusercontent.com/peter1965p/pi-db-studio/HEAD/docs/datenbank.png" width="200" alt="Screenshot"> |
+| Entwicklungsumgebung (Visual Death Studio) | Webseiten, Formulare und Code visuell bauen. | Beta | Python, PySide6 | [visual-death-studio](https://github.com/peter1965p/visual-death-studio) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-studio/HEAD/docs/visueller-editor.png" width="200" alt="Screenshot"> |
+| Mail-Client (Visual Death Mail) | E-Mail lokal speichern und durchsuchen, mit Kalender und Planer. | Beta | Python, Qt, SQLite | [visual-death-mail](https://github.com/peter1965p/visual-death-mail) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-mail/HEAD/docs/mail.png" width="200" alt="Screenshot"> |
+| Beleg-Scanner (Visual Death Tank) | Tankquittungen und Kassenbons am Handy erfassen. | Beta | Kotlin, Android | [visual-death-tank](https://github.com/peter1965p/visual-death-tank) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-tank/HEAD/docs/screenshots/tanken.png" width="200" alt="Screenshot"> |
+| Routenplaner (Visual Death Route) | Routen planen, Spritkosten rechnen, Tankbuch führen. | Beta | Python, PySide6, OpenStreetMap | [visual-death-route](https://github.com/peter1965p/visual-death-route) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-route/HEAD/docs/fenster.png" width="200" alt="Screenshot"> |
+| KI-Bildprogramm (Visual Death Art) | Bilder aus einer Idee erzeugen und mit einem Banner versehen. | Beta | Python, PySide6, Cloudflare Workers AI | [visual-death-art](https://github.com/peter1965p/visual-death-art) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-art/HEAD/docs/fenster.png" width="200" alt="Screenshot"> |
+| Software- und Update-Verwaltung (Visual Death SysUpdate) | Pakete und Updates unter Arch Linux ohne Konsole verwalten. | fertig | Python, Qt 6 | [auto-update-gui](https://github.com/peter1965p/auto-update-gui) | <img src="https://raw.githubusercontent.com/peter1965p/auto-update-gui/HEAD/docs/screenshot-sysupdate.png" width="200" alt="Screenshot"> |
+| Linux-Distribution (Visual Death Lab OS) | Arch-basiertes System mit eigenem Installer und Heim-Lab. | Beta | Python, PyQt6, archiso | [visual-death-lab-os](https://github.com/peter1965p/visual-death-lab-os) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-lab-os/HEAD/docs/aufbau-und-fakten/bilder/19-lab-zentrale-echt.png" width="200" alt="Screenshot"> |
+| Haushaltsbuch (Visual Death Haushalt) | Erfasste Bons am Rechner auswerten. | Beta | Python, PySide6 | noch nicht öffentlich | TODO |
+| Beat-Programm (Visual Death BeatStudio) | Beats bauen und als Audio exportieren. | Beta | Python, PyQt6 | noch nicht veröffentlicht | TODO |
+
+## Warum diese Projekte
+
+Wiederkehrende Entscheidungen, belegt in den READMEs der Projekte:
+
+- **Native Oberflächen statt Web-Hülle.** Die Desktop-Programme nutzen Qt. Der Mail-Client kommt ohne Browser-Engine aus: HTML-Mails werden zu Text, Skripte und Bilder werden nicht geladen.
+- **Daten lokal.** Mail liegt in SQLite mit Volltextsuche (FTS5). Route speichert lokal und gleicht auf Wunsch über TLS mit der eigenen PostgreSQL ab. Tank erkennt Text auf dem Handy, ohne Cloud.
+- **Geheimnisse in den Schlüsselbund.** DB Studio, Route, Art und Haushalt legen Passwörter bzw. Token im Schlüsselbund des Systems ab.
+- **KI fragt, bevor sie etwas ändert.** DB Studio führt KI-Vorschläge erst nach Bestätigung aus; Mail nutzt ein Claude-Code-Abo oder lokal Ollama.
+- **Gefährliches sichtbar machen.** DB Studio fragt bei `UPDATE`/`DELETE` ohne `WHERE` nach und zeigt vor dem Löschen die Folgen. SysUpdate kann vor Updates einen Btrfs-Snapshot anlegen.
+- **Aufeinander aufbauen.** Tank, Route und Haushalt teilen sich Datenformat und Datenbank.
+
+## Wie ich arbeite
+
+- **Von mir:** Architektur, Anforderungen, Entscheidungen und Review.
+- **Implementierung:** mit Claude Code.
+- **Prüfung:** automatisierte Tests in den Repositories; bei Lab OS zusätzlich Pflichtenheft und Testprotokoll unter `docs/`.
+
+## Lizenz
+
+Diese Übersicht steht unter der MIT-Lizenz (siehe `LICENSE`). Für die einzelnen Projekte gilt die Lizenz des jeweiligen Repositories.
