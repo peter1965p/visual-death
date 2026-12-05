@@ -27,6 +27,13 @@ Documentation is mostly in German, and the status column says honestly how far e
 | Haushaltsbuch (Visual Death Haushalt) | Erfasste Bons am Rechner auswerten. | Beta | Python, PySide6 | noch nicht öffentlich | <img src="docs/screenshots/haushalt.png" width="200" alt="Screenshot"> |
 | Beat-Programm (Visual Death BeatStudio) | Beats bauen und als Audio exportieren. | Beta | Python, PyQt6 | [visual-death-beatstudio](https://github.com/peter1965p/visual-death-beatstudio) | <img src="docs/screenshots/beatstudio.png" width="200" alt="Screenshot"> |
 
+## Weitere Projekte
+
+| Name | Zweck | Status | Stack | Link | Screenshot |
+|---|---|---|---|---|---|
+| Cloud-Speicher-Apps (PlexCloud) | Dateien aus PlexCloud am Handy und am Rechner nutzen, mit Ende-zu-Ende verschlüsseltem Tresor-Ordner. | Beta | Kotlin (Android); Rust, Tauri, Vue (Linux, Windows) | [Android](https://github.com/peter1965p/PlexCloud), [Desktop](https://github.com/peter1965p/PlexCloud-Desktop) | <img src="docs/screenshots/plexcloud.png" width="200" alt="Screenshot"> |
+| Haltbarkeits-Wächter (MHD Safety) | Haltbarkeitsdaten von Lebensmitteln erfassen und rechtzeitig erinnern. | fertig | Kotlin, Android | [MHDSafety](https://github.com/peter1965p/MHDSafety) | <img src="docs/screenshots/mhdsafety.png" width="200" alt="Screenshot"> |
+
 ## Warum diese Projekte
 
 Wiederkehrende Entscheidungen, belegt in den READMEs der Projekte:
