@@ -22,8 +22,8 @@ Documentation is mostly in German, and the status column says honestly how far e
 | KI-Bildprogramm (Visual Death Art) | Bilder aus einer Idee erzeugen und mit einem Banner versehen. | Beta | Python, PySide6, Cloudflare Workers AI | [visual-death-art](https://github.com/peter1965p/visual-death-art) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-art/HEAD/docs/fenster.png" width="200" alt="Screenshot"> |
 | Software- und Update-Verwaltung (Visual Death SysUpdate) | Pakete und Updates unter Arch Linux ohne Konsole verwalten. | fertig | Python, Qt 6 | [auto-update-gui](https://github.com/peter1965p/auto-update-gui) | <img src="https://raw.githubusercontent.com/peter1965p/auto-update-gui/HEAD/docs/screenshot-sysupdate.png" width="200" alt="Screenshot"> |
 | Linux-Distribution (Visual Death Lab OS) | Arch-basiertes System mit eigenem Installer und Heim-Lab. | Beta | Python, PyQt6, archiso | [visual-death-lab-os](https://github.com/peter1965p/visual-death-lab-os) | <img src="https://raw.githubusercontent.com/peter1965p/visual-death-lab-os/HEAD/docs/aufbau-und-fakten/bilder/19-lab-zentrale-echt.png" width="200" alt="Screenshot"> |
-| Haushaltsbuch (Visual Death Haushalt) | Erfasste Bons am Rechner auswerten. | Beta | Python, PySide6 | noch nicht öffentlich | TODO |
-| Beat-Programm (Visual Death BeatStudio) | Beats bauen und als Audio exportieren. | Beta | Python, PyQt6 | noch nicht veröffentlicht | TODO |
+| Haushaltsbuch (Visual Death Haushalt) | Erfasste Bons am Rechner auswerten. | Beta | Python, PySide6 | noch nicht öffentlich | <img src="docs/screenshots/haushalt.png" width="200" alt="Screenshot"> |
+| Beat-Programm (Visual Death BeatStudio) | Beats bauen und als Audio exportieren. | Beta | Python, PyQt6 | noch nicht veröffentlicht | <img src="docs/screenshots/beatstudio.png" width="200" alt="Screenshot"> |
 
 ## Warum diese Projekte
 
