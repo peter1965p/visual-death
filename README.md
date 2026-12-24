@@ -55,3 +55,7 @@ Wiederkehrende Entscheidungen, belegt in den READMEs der Projekte:
 ## Lizenz
 
 Diese Übersicht steht unter der MIT-Lizenz (siehe `LICENSE`). Für die einzelnen Projekte gilt die Lizenz des jeweiligen Repositories.
+
+## Versionsliste statt GitHub-API
+
+Alle Visual-Death-Programme und SysUpdate prüfen ihre Updates ohne die GitHub-API (60 Anfragen pro Stunde und Netzadresse ohne Anmeldung): Sie lesen die neueste Version über die Weiterleitung von `github.com/<repo>/releases/latest` und die Angaben aus `versionen.json` auf dem Download-Server. `tools/versionen-veroeffentlichen.sh` schreibt diese Liste nach jedem Release neu.
