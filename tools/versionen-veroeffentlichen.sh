@@ -5,7 +5,7 @@
 # Aufruf nach jedem Release:  sh tools/versionen-veroeffentlichen.sh
 # Setzt voraus: gh (angemeldet, nur lesend genutzt) und rclone mit dem Remote r2dl. Zugangsdaten werden nicht ausgegeben.
 set -eu
-REPOS="auto-update-gui visual-death-lab-os visual-death-net visual-death-mail visual-death-chat visual-death-studio visual-death-art visual-death-route \
+REPOS="auto-update-gui visual-death-lab-os visual-death-net visual-death-mail visual-death-chat visual-death-term visual-death-studio visual-death-art visual-death-route \
 visual-death-db-studio visual-death-beatstudio visual-death-tank visual-death-phone visual-death-security visual-death-haushalt"
 D=$(mktemp -d); trap 'rm -rf "$D"' EXIT; mkdir "$D/r"
 for r in $REPOS; do
