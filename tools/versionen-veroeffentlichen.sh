@@ -6,7 +6,7 @@
 # Setzt voraus: gh (angemeldet, nur lesend genutzt) und rclone mit dem Remote r2dl. Zugangsdaten werden nicht ausgegeben.
 set -eu
 REPOS="auto-update-gui visual-death-lab-os visual-death-net visual-death-mail visual-death-chat visual-death-term visual-death-studio visual-death-art visual-death-route \
-visual-death-db-studio visual-death-beatstudio visual-death-tank visual-death-phone visual-death-security visual-death-haushalt visual-death-zeit"
+visual-death-db-studio visual-death-beatstudio visual-death-tank visual-death-phone visual-death-security visual-death-haushalt visual-death-zeit visual-death-handoff"
 D=$(mktemp -d); trap 'rm -rf "$D"' EXIT; mkdir "$D/r"
 for r in $REPOS; do
   gh api "repos/peter1965p/$r/releases/latest" > "$D/r/$r.json" 2>/dev/null || rm -f "$D/r/$r.json"      # ohne Release: weglassen
